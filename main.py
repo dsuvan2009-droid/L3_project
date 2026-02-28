@@ -1,3 +1,3 @@
 name=input("What's your name?")
-achievement=input("What did you get?")
-print("Congratulations for winning:" ,achievement)
+achievement=input("Enter your achievement")
+print("Congratulations", name.upper() ,achievement)
